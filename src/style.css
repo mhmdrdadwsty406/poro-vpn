@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #0b1020;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+main { padding: 55px 20px; }
+h1 { color: #36d6ff; font-size: 36px; }
+.status {
+  margin: 35px auto;
+  padding: 20px;
+  background: #17233a;
+  border-radius: 15px;
+}
+button {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin: 14px 0;
+  border: 0;
+  border-radius: 12px;
+  background: #087de0;
+  color: white;
+  font-size: 17px;
+}
